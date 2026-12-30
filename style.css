@@ -12,15 +12,16 @@ header a:hover,footer a:hover{text-decoration:underline}
 h1{margin:0 0 0 -.035em;letter-spacing:-.076em;font-size:min(13vw,190px);line-height:.82}
 .intro p{font-size:clamp(20px,2.3vw,34px);letter-spacing:-.05em;margin:0;line-height:1.3}
 .intro span{display:block;font-size:.61em;letter-spacing:.06em;margin-top:6px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid{--key-width:48%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .tile{min-width:0;grid-template-columns:minmax(0,1fr);display:grid;grid-template-rows:auto 1fr auto;padding:clamp(18px,2vw,32px);height:clamp(270px,25vw,365px);background:white;border-radius:5px}
 .key{background:#d8dfe2}
 .vinyl{background:#212222;color:#f6f5f0}
 .ime{background:#e5ddd0}
 .number{font:13px monospace;letter-spacing:.04em}
 img{display:block;align-self:center;justify-self:center;max-width:86%;transition:transform .3s}
-.mixer img{width:61%}
-.key img{width:48%}
+/* Match STKEY's 100/462 letter height to the mixer's L and E (119/1076). */
+.mixer img{width:calc(var(--key-width) * 100 / 462 * 1076 / 119);max-width:100%}
+.key img{width:var(--key-width)}
 .vinyl img{height:clamp(124px,12vw,175px)}
 .ime img{height:clamp(92px,8vw,118px);border-radius:22%}
 .caption{justify-content:flex-start;gap:10px;font-size:14px}
