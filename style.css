@@ -14,9 +14,9 @@ h1{margin:0 0 0 -.035em;letter-spacing:-.076em;font-size:min(13vw,190px);line-he
 .intro span{display:block;font-size:.61em;letter-spacing:.06em;margin-top:6px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .tile{min-width:0;grid-template-columns:minmax(0,1fr);display:grid;grid-template-rows:auto 1fr auto;padding:clamp(18px,2vw,32px);height:clamp(270px,25vw,365px);background:white;border-radius:5px}
-.key{background:#c3d2ff}
+.key{background:#d8dfe2}
 .vinyl{background:#212222;color:#f6f5f0}
-.ime{background:#ffe3a8}
+.ime{background:#e5ddd0}
 .number{font:13px monospace;letter-spacing:.04em}
 img{display:block;align-self:center;justify-self:center;max-width:86%;transition:transform .3s}
 .mixer img{width:61%}
