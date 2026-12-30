@@ -9,9 +9,10 @@ body{margin:auto;width:92%;max-width:1340px;background:#f6f5f0;color:#161615;fon
 a{color:inherit;text-decoration:none}
 header,footer,nav,.intro,.caption,.language{display:flex;align-items:center;justify-content:space-between}
 header,footer{padding:21px 0;font-size:14px}
-header{border-bottom:1px solid}
-nav{gap:28px}
-.language{gap:9px}
+header{border-bottom:1px solid;flex-wrap:wrap;gap:12px}
+header a{white-space:nowrap}
+nav{gap:28px;flex-wrap:wrap}
+.language{gap:9px;margin-left:auto}
 [aria-current]{text-decoration:underline;text-underline-offset:4px;font-weight:bold}
 header a:hover,footer a:hover{text-decoration:underline}
 .intro{padding:4vw 0;align-items:flex-end}
@@ -44,8 +45,7 @@ section{display:grid;grid-template-columns:1fr 2fr;border-block:1px solid;margin
 h2{margin:0;letter-spacing:-.04em}
 section p{font-size:clamp(18px,1.9vw,28px);line-height:1.6;margin:0;max-width:48em}
 section p+p{margin-top:1em}
-.development{margin-top:2.5rem;font-size:15px}
-.development p{font-size:inherit;line-height:1.7}
+section+section{margin-top:0;border-top:0}
 .development p:first-child{font-weight:bold}
 .development p+p{margin-top:.6em}
 .development ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;padding:0;margin:1em 0 0}
@@ -58,7 +58,8 @@ footer{flex-wrap:wrap;gap:14px}
 }
 @media(max-width:650px){
 header,footer{font-size:12px;padding:16px 0}
-nav{gap:15px}
+nav{gap:clamp(8px,3vw,15px)}
+.language{gap:6px}
 .intro,section{display:block;padding:36px 0}
 h1{font-size:17.6vw}
 .intro p{font-size:18px;margin-top:18px}
