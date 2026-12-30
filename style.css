@@ -1,3 +1,9 @@
+@font-face{
+  font-family:"Space Grotesk";
+  src:url("./assets/fonts/SpaceGrotesk-SemiBold.ttf") format("truetype");
+  font-weight:600;
+  font-display:swap;
+}
 *{box-sizing:border-box}
 body{margin:auto;width:92%;max-width:1340px;background:#f6f5f0;color:#161615;font:16px Arial,"Noto Sans JP",sans-serif}
 a{color:inherit;text-decoration:none}
@@ -22,10 +28,15 @@ img{display:block;align-self:center;justify-self:center;max-width:86%;transition
 /* Match STKEY's 100/462 letter height to the mixer's L and E (119/1076). */
 .mixer img{width:calc(var(--key-width) * 100 / 462 * 1076 / 119);max-width:100%}
 .key img{width:var(--key-width)}
+.vinyl-brand{
+  align-self:center;
+  display:grid;
+  justify-items:center;
+  font:600 clamp(24px,2.4vw,35px)/1.1 "Space Grotesk",sans-serif;
+}
 .vinyl img{height:clamp(124px,12vw,175px)}
 .ime img{height:clamp(92px,8vw,118px);border-radius:22%}
 .caption{justify-content:flex-start;gap:10px;font-size:14px}
-strong{font-size:21px;letter-spacing:-.035em}
 .caption::after{content:"↗";font-size:26px;margin-left:auto}
 .tile:focus-visible{outline:3px solid #2760ef;outline-offset:2px}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.tile:hover img{transform:scale(1.06)}}
@@ -35,7 +46,6 @@ section p{font-size:clamp(18px,1.9vw,28px);line-height:1.6;margin:0;max-width:48
 section p+p{margin-top:1em}
 @media(max-width:1020px){
 .caption{display:block;position:relative;padding-right:30px;font-size:13px}
-strong{display:block;margin-bottom:4px}
 .caption::after{position:absolute;right:0;bottom:0}
 }
 @media(max-width:650px){
