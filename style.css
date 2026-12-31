@@ -15,10 +15,12 @@ nav{gap:28px;flex-wrap:wrap}
 .language{gap:9px;margin-left:auto}
 [aria-current]{text-decoration:underline;text-underline-offset:4px;font-weight:bold}
 header a:hover,footer a:hover{text-decoration:underline}
-.intro{padding:4vw 0;align-items:flex-end}
+.intro{padding:4vw 0 2.4vw;align-items:flex-end}
 h1{margin:0 0 0 -.035em;letter-spacing:-.076em;font-size:min(13vw,190px);line-height:.82}
 .intro p{font-size:clamp(20px,2.3vw,34px);letter-spacing:-.05em;margin:0;line-height:1.3}
 .intro span{display:block;font-size:.61em;letter-spacing:.06em;margin-top:6px}
+.concept{margin:0 0 clamp(24px,3vw,44px);font-size:clamp(16px,1.85vw,27px);line-height:1.6;text-wrap:balance}
+:lang(ja).concept{word-break:keep-all;overflow-wrap:anywhere}
 .grid{--key-width:48%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .tile{min-width:0;grid-template-columns:minmax(0,1fr);display:grid;grid-template-rows:auto 1fr auto;padding:clamp(18px,2vw,32px);height:clamp(270px,25vw,365px);background:white;border-radius:5px}
 .key{background:#111214;color:#f6f5f0}
@@ -61,6 +63,8 @@ header,footer{font-size:12px;padding:16px 0}
 nav{gap:clamp(8px,3vw,15px)}
 .language{gap:6px}
 .intro,section{display:block;padding:36px 0}
+.intro{padding-bottom:20px}
+:lang(ja).concept{font-size:clamp(14px,4.5vw,18px)}
 h1{font-size:17.6vw}
 .intro p{font-size:18px;margin-top:18px}
 .intro span{display:inline;margin-left:14px;font-size:12px}
